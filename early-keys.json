@@ -1,0 +1,20 @@
+{
+  "releases": {
+    "early-1": {
+      "version": 1,
+      "title": "NotYourSpace · Орбита 1",
+      "date": "2026-12-22T18:29:35.749Z",
+      "freeAt": null,
+      "month": "2026-12",
+      "opened": false,
+      "mid": "616aed",
+      "check": "485fef66471e5450",
+      "wf": "r8VRg_Va9ULJFZu27r5TkAqIO1qtKhyQGyUeIsVFoeuhG2m05x7fSdc-fvv4mypBpiV41n4pUODj3UPK",
+      "wm": "84v2ZFHlsurXRNPjZQH93BYMf6yrx5cLhalSVWQUmoVLie0tpZfJJfDT7DDr0xjtji_l1K0L5IJc2zUe"
+    }
+  },
+  "master": {
+    "id": "616aed",
+    "check": "c5d5c385f9af6fae"
+  }
+}
