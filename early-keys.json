@@ -47,6 +47,18 @@
       "check": "9707e4bee3b6ac09",
       "wf": "VG_JcaU6WYgOajHFKNhDuGnGH5ISnI3VsBHm4G02ONGepC5PU0geXXIjyqydB-oSQoiZVyYiu6klutjD",
       "wm": "uNo5WcHVxw5jOMy9buBwLSdIkMjsWHjZQKofkAoD4SYTkXiz_jhjvKDmQLeZd4Mbwsc1tshBwe8wCn-d"
+    },
+    "early-5": {
+      "version": 5,
+      "title": "Обновление",
+      "date": "2026-12-26T11:02:51.484Z",
+      "freeAt": null,
+      "month": "2026-12",
+      "opened": false,
+      "mid": "616aed",
+      "check": "42a8c808e014ba4c",
+      "wf": "Vwmucdhbdx-bdaTNP69Kct55NMq7oBASLcca4eDUyAoqewlqg8_teUh2-TGly_isiqVPQ1FlpDft-paa",
+      "wm": "IaIVy5JypMqjVOjnv6tgMUcFMarG69I5w-HrN041x-xMb9aneXvaBCw6_vg2zkUqKgM-sXIMbn2uC2WF"
     }
   },
   "master": {
